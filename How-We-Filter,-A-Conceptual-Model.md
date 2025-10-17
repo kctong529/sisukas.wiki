@@ -1,5 +1,3 @@
-# How We Filter, A Conceptual Model (v1.0)
-
 > **Document Context**: This is part of the Sisukas documentation suite:
 > - `conceptual.md`: Theoretical design and rationale (this document)
 > - `dev-guide.md`: Implementation overview
